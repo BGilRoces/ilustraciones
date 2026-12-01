@@ -99,7 +99,7 @@
           id="campo"
           class="clip"
           data-composition-id="campo"
-          data-composition-src="compositions/campo.html"
+          data-composition-src="compositions/tropero/campo.html"
           data-start="0"
           data-duration="7.4"
           data-track-index="0"
@@ -112,7 +112,7 @@
             id="vaca"
             class="clip"
             data-composition-id="vaca"
-            data-composition-src="compositions/vaca.html"
+            data-composition-src="compositions/tropero/vaca.html"
             data-start="0"
             data-duration="7.4"
             data-track-index="1"
@@ -138,7 +138,7 @@
 
       gsap.set("#scene", { transformOrigin: "0 0" });
 
-      // La vaca avanza (el ciclo de patas vive en compositions/vaca.html). 0 -> 3.2s.
+      // La vaca avanza (el ciclo de patas vive en compositions/tropero/vaca.html). 0 -> 3.2s.
       tl.fromTo("#cowWrap", { x: -260 }, { x: -40, duration: 3.2, ease: "sine.inOut" }, 0);
 
       // Camera settles, then punches into the ear tag.

@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        #caravana { position: absolute; inset: 0; font-family: Segoe UI, Arial, sans-serif; }
+        #caravana svg { width: 100%; height: 100%; overflow: visible; }
+      </style>
+
+      <div id="caravana" data-composition-id="caravana" data-width="520" data-height="560">
+        <svg viewBox="0 0 520 560" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="250" cy="130" rx="156" ry="80" fill="#a85a32" transform="rotate(-12 250 130)" />
+          <ellipse cx="248" cy="132" rx="122" ry="54" fill="#e8a98a" transform="rotate(-12 248 132)" />
+          <ellipse cx="240" cy="104" rx="90" ry="14" fill="#8a4524" opacity="0.18" transform="rotate(-12 240 104)" />
+          <g id="car-tag">
+          <rect x="250" y="160" width="24" height="56" rx="9" fill="#c99a15" />
+          <rect x="170" y="204" width="184" height="236" rx="30" fill="#f3c524" stroke="#c99a15" stroke-width="6" />
+          <rect x="184" y="214" width="156" height="12" rx="6" fill="#fff" opacity="0.45" />
+          <text data-layout-ignore x="262" y="308" font-size="88" font-weight="800" fill="#4a3a08" text-anchor="middle" >456</text>
+          <text data-layout-ignore x="262" y="372" font-size="60" font-weight="700" fill="#4a3a08" text-anchor="middle" >789</text>
+          <circle cx="262" cy="410" r="8" fill="#4a3a08" />
+          <path d="M 240 400 A 26 26 0 0 0 240 420 M 284 400 A 26 26 0 0 1 284 420" stroke="#4a3a08" stroke-width="5" fill="none" stroke-linecap="round" />
+          </g>
+          <circle cx="262" cy="170" r="17" fill="#b9b3a4" stroke="#8d8778" stroke-width="3" />
+          <circle cx="262" cy="170" r="6" fill="#5B5548" />
+          <path id="car-w1" d="M 386.8 292.1 A 40 40 0 0 1 386.8 337.9" stroke="#9A9F25" stroke-width="9" fill="none" stroke-linecap="round" /><path id="car-w2" d="M 408.1 277.1 A 66 66 0 0 1 408.1 352.9" stroke="#9A9F25" stroke-width="9" fill="none" stroke-linecap="round" /><path id="car-w3" d="M 429.4 262.2 A 92 92 0 0 1 429.4 367.8" stroke="#9A9F25" stroke-width="9" fill="none" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        gsap.set("#car-tag", { svgOrigin: "262 170" });
+        tl.fromTo("#car-tag", { rotation: -6 }, { rotation: 6, duration: 0.7, repeat: 5, yoyo: true, ease: "sine.inOut" }, 0);
+        ["#car-w1", "#car-w2", "#car-w3"].forEach((s, i) => tl.fromTo(s, { opacity: 0.12 }, { opacity: 1, duration: 0.4, repeat: 7, yoyo: true, ease: "sine.inOut" }, i * 0.18));
+
+        window.__timelines["caravana"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

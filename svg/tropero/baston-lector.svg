@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" font-family="Segoe UI, Arial, sans-serif">
+<ellipse cx="380" cy="408" rx="300" ry="12" fill="rgba(20,30,10,0.22)" />
+<path id="bas-w1" d="M 113 217 A 40 40 0 0 0 113 263" stroke="#9A9F25" stroke-width="9" fill="none" stroke-linecap="round" /><path id="bas-w2" d="M 92 202 A 66 66 0 0 0 92 278" stroke="#9A9F25" stroke-width="9" fill="none" stroke-linecap="round" /><path id="bas-w3" d="M 70.6 187 A 92 92 0 0 0 70.6 293" stroke="#9A9F25" stroke-width="9" fill="none" stroke-linecap="round" />
+<g id="bas-reader">
+<path d="M 150 229 Q 144 240 150 251 L 336 266 L 336 214 Z" fill="#1f1f1f" />
+<path d="M 160 227 L 330 218 L 330 226 L 162 233 Z" fill="#fff" opacity="0.14" />
+<path d="M 500 224 H 600 Q 612 224 612 240 Q 612 256 600 256 H 500 Z" fill="#1f1f1f" />
+<rect x="510" y="228" width="92" height="6" rx="3" fill="#fff" opacity="0.12" />
+<rect x="594" y="198" width="104" height="84" rx="38" fill="#f7d21e" stroke="#c9a400" stroke-width="4" />
+<rect x="610" y="206" width="60" height="9" rx="4.5" fill="#fff" opacity="0.45" />
+<text x="644" y="250" font-size="13" font-weight="800" fill="#1f1f1f" text-anchor="middle" >SRS2</text>
+<rect x="688" y="212" width="26" height="56" rx="9" fill="#1f1f1f" /><rect x="695" y="219" width="5" height="42" rx="2.5" fill="#fff" opacity="0.14" />
+<path d="M 330 192 Q 330 176 352 176 H 470 Q 512 176 512 214 V 268 Q 512 304 470 304 H 352 Q 330 304 330 288 Z" fill="#f7d21e" stroke="#c9a400" stroke-width="4" />
+<path d="M 344 186 H 460" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity="0.45" />
+<rect x="346" y="200" width="76" height="72" rx="10" fill="#1f1f1f" />
+<rect x="352" y="206" width="64" height="58" rx="6" fill="#b9dc9a" />
+<rect id="bas-glow" x="352" y="206" width="64" height="58" rx="6" fill="#eaffd0" opacity="0" />
+<g id="bas-wait" opacity="0"><text x="384" y="240" font-size="11" font-weight="800" fill="#1d3a12" text-anchor="middle" >LEYENDO…</text></g>
+<g id="bas-num"><text x="384" y="233" font-size="14" font-weight="800" fill="#1d3a12" text-anchor="middle" >456 789</text><text x="384" y="252" font-size="12" font-weight="800" fill="#2d5a1a" text-anchor="middle" >OK ✓</text></g>
+<circle cx="446" cy="214" r="6" fill="#1f1f1f" /><circle cx="474" cy="214" r="6" fill="#1f1f1f" />
+<circle cx="446" cy="240" r="6" fill="#1f1f1f" /><circle cx="474" cy="240" r="6" fill="#1f1f1f" />
+<path d="M 440 268 l 12 0 l -6 9 Z M 468 277 l 12 0 l -6 -9 Z" fill="#1f1f1f" />
+<rect x="486" y="276" width="14" height="9" rx="2" fill="none" stroke="#1f1f1f" stroke-width="2.5" />
+</g>
+</svg>

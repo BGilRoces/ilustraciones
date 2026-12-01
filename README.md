@@ -2,14 +2,27 @@
 
 Biblioteca de ilustraciones animadas reutilizables para videos hechos con [HyperFrames](https://hyperframes.heygen.com) (HTML + GSAP renderizado a MP4).
 
-Cada pieza es una sub-composición en `compositions/`. Un video nuevo se arma combinando piezas desde un `index.html`, sin copiar código.
+Cada pieza es una sub-composición en `compositions/<marca>/` (hoy solo `tropero/`). Un video nuevo se arma combinando piezas desde un `index.html`, sin copiar código.
 
 ## Catálogo
 
 | Pieza | Archivo | Qué es | Tamaño |
 |---|---|---|---|
-| `campo` | `compositions/campo.html` | Cielo, sol, nubes, loma y pasto | 1080×1920 |
-| `vaca` | `compositions/vaca.html` | Vaca con caravana en la oreja y ciclo de caminata (~3,2 s) | 620×430 |
+| `campo` | `compositions/tropero/campo.html` | Cielo, sol, nubes, loma y pasto | 1080×1920 |
+| `vaca` | `compositions/tropero/vaca.html` | Vaca con caravana en la oreja y ciclo de caminata (~3,2 s) | 620×430 |
+| `caravana` | `compositions/tropero/caravana.html` | Caravana electrónica colgando de la oreja, se balancea y emite ondas | 520×560 |
+| `dni-vaca` | `compositions/tropero/dni-vaca.html` | "DNI bovino": tarjeta con foto, caravana, raza, peso y chip; brillo al final | 680×440 |
+| `baston-lector` | `compositions/tropero/baston-lector.html` | Bastón lector amarillo y negro con ondas; la pantalla pasa de LEYENDO a 456 789 OK | 720×440 |
+| `vaca-pesandose` | `compositions/tropero/vaca-pesandose.html` | Vaca sobre balanza; el visor cuenta hasta 438 kg | 760×500 |
+| `cuaderno` | `compositions/tropero/cuaderno.html` | Cuaderno espiralado; la lapicera escribe renglones y tilda cada uno | 560×560 |
+| `persona-compu` | `compositions/tropero/persona-compu.html` | Persona tipeando en una laptop (de perfil) | 720×500 |
+| `celular` | `compositions/tropero/celular.html` | Celular con lista de animales ("Tropas") que se va tildando | 360×600 |
+| `jeringa` | `compositions/tropero/jeringa.html` | Jeringa que se vacía gota a gota + frasco de vacuna | 660×420 |
+| `calendario` | `compositions/tropero/calendario.html` | Calendario de marzo con el día 18 resaltado y tilde de sanidad | 480×500 |
+
+Cada pieza nueva también tiene su versión estática en `svg/tropero/<pieza>.svg` (sin animar, fondo transparente), y `ilustraciones.html` es la hoja de contacto para verlas todas juntas. `videos/banco-ilustraciones.html` es un video que las muestra animadas.
+
+Estilo común (el de la vaca): formas planas con esquinas redondeadas, sombra elíptica suave abajo, marrón `#a85a32`, crema `#faf3e6`, amarillo caravana `#f3c524`, verde Tropero `#9A9F25`, gris pizarra `#5B5548`.
 
 ## Cómo usar una pieza
 
@@ -18,7 +31,7 @@ En el `index.html` del video, cada pieza es un host con `data-composition-src`:
 ```html
 <div id="campo" class="clip"
      data-composition-id="campo"
-     data-composition-src="compositions/campo.html"
+     data-composition-src="compositions/tropero/campo.html"
      data-start="0" data-duration="7.4" data-track-index="0"
      data-width="1080" data-height="1920"></div>
 ```
@@ -51,6 +64,7 @@ Ojo: si editás en Studio, los cambios van a `index.html`; guardalos con `video:
 Videos guardados:
 
 - `vaca-demo`: la vaca camina, zoom a la caravana, texto "Caravana electrónica".
+- `banco-ilustraciones`: grilla con todas las piezas animadas (para ver el banco completo).
 
 ## En otra computadora
 
@@ -66,6 +80,6 @@ Los renders (`*.mp4`) y la carpeta `.hyperframes/` no se suben. Las skills de Hy
 
 ## Agregar piezas nuevas
 
-1. Crear `compositions/<nombre>.html` con `<template>` (estilos, markup y script adentro), id propio y su timeline en `window.__timelines["<nombre>"]`.
+1. Crear `compositions/<marca>/<nombre>.html` (hoy solo existe `tropero/`) con `<template>` (estilos, markup y script adentro), id propio y su timeline en `window.__timelines["<nombre>"]`.
 2. Agregarla a la tabla del catálogo.
 3. `npm run check` y `npx hyperframes snapshot --at ...` antes de commitear.
