@@ -1,0 +1,10 @@
+<svg viewBox="0 0 1080 460" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+<ellipse cx="540" cy="448" rx="500" ry="12" fill="rgba(20,30,10,0.22)" />
+<rect x="40" y="10" width="54" height="430" rx="10" fill="#86592f" /><rect x="986" y="10" width="54" height="430" rx="10" fill="#86592f" />
+<rect x="40" y="10" width="14" height="430" rx="7" fill="#fff" opacity="0.12" /><rect x="986" y="10" width="14" height="430" rx="7" fill="#fff" opacity="0.12" />
+<rect x="86" y="70" width="908" height="36" rx="10" fill="#a8744a" /><rect x="86" y="70" width="908" height="9" rx="4" fill="#fff" opacity="0.16" /><rect x="86" y="98" width="908" height="8" rx="4" fill="#000" opacity="0.12" />
+<rect x="86" y="168" width="908" height="36" rx="10" fill="#a8744a" /><rect x="86" y="168" width="908" height="9" rx="4" fill="#fff" opacity="0.16" /><rect x="86" y="196" width="908" height="8" rx="4" fill="#000" opacity="0.12" />
+<rect x="86" y="266" width="908" height="36" rx="10" fill="#a8744a" /><rect x="86" y="266" width="908" height="9" rx="4" fill="#fff" opacity="0.16" /><rect x="86" y="294" width="908" height="8" rx="4" fill="#000" opacity="0.12" />
+<rect x="86" y="364" width="908" height="36" rx="10" fill="#a8744a" /><rect x="86" y="364" width="908" height="9" rx="4" fill="#fff" opacity="0.16" /><rect x="86" y="392" width="908" height="8" rx="4" fill="#000" opacity="0.12" />
+<path d="M 94 400 L 986 106" stroke="#94643c" stroke-width="30" stroke-linecap="butt" /><path d="M 94 388 L 986 94" stroke="#fff" stroke-width="5" opacity="0.12" />
+</svg>

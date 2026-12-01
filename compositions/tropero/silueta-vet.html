@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        #silueta-vet { position: absolute; inset: 0; font-family: Segoe UI, Arial, sans-serif; }
+        #silueta-vet svg { width: 100%; height: 100%; overflow: visible; }
+      </style>
+
+      <div id="silueta-vet" data-composition-id="silueta-vet" data-width="320" data-height="700">
+        <svg viewBox="0 0 320 700" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="160" cy="664" rx="110" ry="12" fill="rgba(20,30,10,0.22)" />
+<g id="vet-all">
+<rect x="108" y="440" width="46" height="210" rx="14" fill="#2a2619" /><rect x="166" y="440" width="46" height="210" rx="14" fill="#2a2619" />
+<rect x="100" y="628" width="62" height="28" rx="12" fill="#1c1912" /><rect x="160" y="628" width="62" height="28" rx="12" fill="#1c1912" />
+<g id="vet-top">
+<path d="M 92 220 Q 92 190 126 186 H 194 Q 228 190 228 220 V 450 H 92 Z" fill="#3A362B" />
+<rect x="104" y="200" width="14" height="240" rx="7" fill="#fff" opacity="0.06" />
+<path d="M 160 192 V 450" stroke="#2a2619" stroke-width="3" />
+<g id="vet-head"><rect x="144" y="156" width="32" height="40" rx="10" fill="#3A362B" />
+<circle cx="160" cy="118" r="44" fill="#3A362B" />
+<path d="M 114 108 Q 120 62 160 62 Q 200 62 206 108 Z" fill="#1c1912" /><path d="M 190 102 H 246 Q 252 108 244 112 H 190 Z" fill="#1c1912" /></g>
+<path d="M 92 224 Q 70 300 88 392 L 112 392 Q 104 310 118 236 Z" fill="#3A362B" />
+<g id="vet-folder"><rect x="162" y="300" width="108" height="132" rx="8" fill="#efe7d4" stroke="#d9cdb4" stroke-width="3" /><rect x="162" y="300" width="108" height="26" rx="8" fill="#9A9F25" /><path d="M 178 350 H 254 M 178 370 H 254 M 178 390 H 236" stroke="#cfd6cf" stroke-width="4" stroke-linecap="round" /></g>
+<path d="M 228 224 Q 250 300 214 372 L 192 360 Q 218 304 206 236 Z" fill="#3A362B" />
+</g></g>
+        </svg>
+      </div>
+
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        gsap.set("#vet-all", { transformOrigin: "160px 650px" });
+        tl.fromTo("#vet-all", { rotation: -0.8 }, { rotation: 0.8, duration: 1.8, repeat: 7, yoyo: true, ease: "sine.inOut" }, 0);
+        gsap.set("#vet-head", { transformOrigin: "160px 160px" });
+        tl.to("#vet-head", { rotation: 7, y: 4, duration: 0.25, ease: "power2.out", yoyo: true, repeat: 1 }, 1.5);
+        [[7.7, -13], [7.95, 13], [8.2, -12], [8.45, 10], [8.7, 0]].forEach((k) => tl.to("#vet-head", { rotation: k[1], duration: 0.22, ease: "sine.inOut" }, k[0]));
+        gsap.set("#vet-folder", { transformOrigin: "216px 432px" });
+        tl.fromTo("#vet-folder", { rotation: 0 }, { rotation: -4, duration: 0.5, repeat: 21, yoyo: true, ease: "sine.inOut" }, 0.4);
+        window.__timelines["silueta-vet"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<svg viewBox="0 0 960 640" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+<ellipse cx="480" cy="612" rx="400" ry="12" fill="rgba(20,30,10,0.18)" />
+<g id="pla-a"><g transform="rotate(-8 170 320)">
+<rect x="46" y="158" width="260" height="340" rx="10" fill="#000" opacity="0.12" />
+<rect x="40" y="150" width="260" height="340" rx="10" fill="#fff" stroke="#d9d4c2" stroke-width="3" />
+<rect x="40" y="150" width="260" height="48" rx="10" fill="#9A9F25" /><rect x="40" y="180" width="260" height="18" fill="#9A9F25" />
+<text data-layout-ignore x="58" y="183" font-size="22" font-weight="800" fill="#fff">Pesadas</text>
+<path d="M 40 216 H 300" stroke="#e6e2d6" stroke-width="2" /><rect x="54" y="228" width="54" height="9" rx="4" fill="#cfd6cf" /><rect x="160" y="228" width="40" height="9" rx="4" fill="#cfd6cf" /><rect x="240" y="228" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 40 254 H 300" stroke="#e6e2d6" stroke-width="2" /><rect x="54" y="266" width="71" height="9" rx="4" fill="#cfd6cf" /><rect x="160" y="266" width="63" height="9" rx="4" fill="#cfd6cf" /><rect x="240" y="266" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 40 292 H 300" stroke="#e6e2d6" stroke-width="2" /><rect x="54" y="304" width="58" height="9" rx="4" fill="#cfd6cf" /><rect x="160" y="304" width="50" height="9" rx="4" fill="#cfd6cf" /><rect x="240" y="304" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 40 330 H 300" stroke="#e6e2d6" stroke-width="2" /><rect x="54" y="342" width="75" height="9" rx="4" fill="#cfd6cf" /><rect x="160" y="342" width="73" height="9" rx="4" fill="#cfd6cf" /><rect x="240" y="342" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 40 368 H 300" stroke="#e6e2d6" stroke-width="2" /><rect x="54" y="380" width="62" height="9" rx="4" fill="#cfd6cf" /><rect x="160" y="380" width="60" height="9" rx="4" fill="#cfd6cf" /><rect x="240" y="380" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 40 406 H 300" stroke="#e6e2d6" stroke-width="2" /><rect x="54" y="418" width="79" height="9" rx="4" fill="#cfd6cf" /><rect x="160" y="418" width="47" height="9" rx="4" fill="#cfd6cf" /><rect x="240" y="418" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 40 444 H 300" stroke="#e6e2d6" stroke-width="2" /><rect x="54" y="456" width="66" height="9" rx="4" fill="#cfd6cf" /><rect x="160" y="456" width="70" height="9" rx="4" fill="#cfd6cf" /><rect x="240" y="456" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 148 198 V 490 M 226 198 V 490" stroke="#e6e2d6" stroke-width="2" />
+</g></g>
+<g id="pla-b"><g transform="rotate(3 470 240)">
+<rect x="346" y="78" width="260" height="340" rx="10" fill="#000" opacity="0.12" />
+<rect x="340" y="70" width="260" height="340" rx="10" fill="#fff" stroke="#d9d4c2" stroke-width="3" />
+<rect x="340" y="70" width="260" height="48" rx="10" fill="#9A9F25" /><rect x="340" y="100" width="260" height="18" fill="#9A9F25" />
+<text data-layout-ignore x="358" y="103" font-size="22" font-weight="800" fill="#fff">Sanidad</text>
+<path d="M 340 136 H 600" stroke="#e6e2d6" stroke-width="2" /><rect x="354" y="148" width="54" height="9" rx="4" fill="#cfd6cf" /><rect x="460" y="148" width="40" height="9" rx="4" fill="#cfd6cf" /><rect x="540" y="148" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 340 174 H 600" stroke="#e6e2d6" stroke-width="2" /><rect x="354" y="186" width="71" height="9" rx="4" fill="#cfd6cf" /><rect x="460" y="186" width="63" height="9" rx="4" fill="#cfd6cf" /><rect x="540" y="186" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 340 212 H 600" stroke="#e6e2d6" stroke-width="2" /><rect x="354" y="224" width="58" height="9" rx="4" fill="#cfd6cf" /><rect x="460" y="224" width="50" height="9" rx="4" fill="#cfd6cf" /><rect x="540" y="224" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 340 250 H 600" stroke="#e6e2d6" stroke-width="2" /><rect x="354" y="262" width="75" height="9" rx="4" fill="#cfd6cf" /><rect x="460" y="262" width="73" height="9" rx="4" fill="#cfd6cf" /><rect x="540" y="262" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 340 288 H 600" stroke="#e6e2d6" stroke-width="2" /><rect x="354" y="300" width="62" height="9" rx="4" fill="#cfd6cf" /><rect x="460" y="300" width="60" height="9" rx="4" fill="#cfd6cf" /><rect x="540" y="300" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 340 326 H 600" stroke="#e6e2d6" stroke-width="2" /><rect x="354" y="338" width="79" height="9" rx="4" fill="#cfd6cf" /><rect x="460" y="338" width="47" height="9" rx="4" fill="#cfd6cf" /><rect x="540" y="338" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 340 364 H 600" stroke="#e6e2d6" stroke-width="2" /><rect x="354" y="376" width="66" height="9" rx="4" fill="#cfd6cf" /><rect x="460" y="376" width="70" height="9" rx="4" fill="#cfd6cf" /><rect x="540" y="376" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 448 118 V 410 M 526 118 V 410" stroke="#e6e2d6" stroke-width="2" />
+</g></g>
+<g id="pla-c"><g transform="rotate(9 780 340)">
+<rect x="656" y="178" width="260" height="340" rx="10" fill="#000" opacity="0.12" />
+<rect x="650" y="170" width="260" height="340" rx="10" fill="#fff" stroke="#d9d4c2" stroke-width="3" />
+<rect x="650" y="170" width="260" height="48" rx="10" fill="#9A9F25" /><rect x="650" y="200" width="260" height="18" fill="#9A9F25" />
+<text data-layout-ignore x="668" y="203" font-size="22" font-weight="800" fill="#fff">Compras</text>
+<path d="M 650 236 H 910" stroke="#e6e2d6" stroke-width="2" /><rect x="664" y="248" width="54" height="9" rx="4" fill="#cfd6cf" /><rect x="770" y="248" width="40" height="9" rx="4" fill="#cfd6cf" /><rect x="850" y="248" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 650 274 H 910" stroke="#e6e2d6" stroke-width="2" /><rect x="664" y="286" width="71" height="9" rx="4" fill="#cfd6cf" /><rect x="770" y="286" width="63" height="9" rx="4" fill="#cfd6cf" /><rect x="850" y="286" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 650 312 H 910" stroke="#e6e2d6" stroke-width="2" /><rect x="664" y="324" width="58" height="9" rx="4" fill="#cfd6cf" /><rect x="770" y="324" width="50" height="9" rx="4" fill="#cfd6cf" /><rect x="850" y="324" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 650 350 H 910" stroke="#e6e2d6" stroke-width="2" /><rect x="664" y="362" width="75" height="9" rx="4" fill="#cfd6cf" /><rect x="770" y="362" width="73" height="9" rx="4" fill="#cfd6cf" /><rect x="850" y="362" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 650 388 H 910" stroke="#e6e2d6" stroke-width="2" /><rect x="664" y="400" width="62" height="9" rx="4" fill="#cfd6cf" /><rect x="770" y="400" width="60" height="9" rx="4" fill="#cfd6cf" /><rect x="850" y="400" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 650 426 H 910" stroke="#e6e2d6" stroke-width="2" /><rect x="664" y="438" width="79" height="9" rx="4" fill="#cfd6cf" /><rect x="770" y="438" width="47" height="9" rx="4" fill="#cfd6cf" /><rect x="850" y="438" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 650 464 H 910" stroke="#e6e2d6" stroke-width="2" /><rect x="664" y="476" width="66" height="9" rx="4" fill="#cfd6cf" /><rect x="770" y="476" width="70" height="9" rx="4" fill="#cfd6cf" /><rect x="850" y="476" width="34" height="9" rx="4" fill="#cfd6cf" />
+<path d="M 758 218 V 510 M 836 218 V 510" stroke="#e6e2d6" stroke-width="2" />
+</g></g>
+<g id="pla-q"><circle cx="480" cy="520" r="54" fill="#7F1B2D" /><text data-layout-ignore x="480" y="543" font-size="76" font-weight="800" fill="#faf3e6" text-anchor="middle">?</text></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg viewBox="0 0 400 290" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="400" height="290" rx="30" fill="#faf3e6" stroke="#d9cdb4" stroke-width="4" />
+<rect x="0" y="0" width="400" height="56" rx="30" fill="#9A9F25" /><rect x="0" y="30" width="400" height="26" fill="#9A9F25" />
+<text data-layout-ignore x="26" y="38" font-size="26" font-weight="800" fill="#fff">Ganancia de peso</text>
+<path d="M 24 252 H 376" stroke="#d9cdb4" stroke-width="3" />
+<rect id="bar-0" x="40" y="182" width="46" height="70" rx="8" fill="#9A9F25" />
+<rect id="bar-1" x="106" y="154" width="46" height="98" rx="8" fill="#9A9F25" />
+<rect id="bar-2" x="172" y="128" width="46" height="124" rx="8" fill="#9A9F25" />
+<rect id="bar-3" x="238" y="96" width="46" height="156" rx="8" fill="#9A9F25" />
+<rect id="bar-4" x="304" y="62" width="46" height="190" rx="8" fill="#7d8120" />
+<path id="bar-line" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" d="M 63 168 L 129 140 L 195 114 L 261 82 L 327 48" stroke="#35476b" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round" />
+<circle id="bar-dot" cx="327" cy="48" r="11" fill="#35476b" opacity="0" />
+</svg>

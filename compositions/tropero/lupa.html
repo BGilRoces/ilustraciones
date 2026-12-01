@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        #lupa { position: absolute; inset: 0; font-family: Segoe UI, Arial, sans-serif; }
+        #lupa svg { width: 100%; height: 100%; overflow: visible; }
+      </style>
+
+      <div id="lupa" data-composition-id="lupa" data-width="300" data-height="340">
+        <svg viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="150" cy="326" rx="90" ry="9" fill="rgba(20,30,10,0.18)" />
+<g id="lupa-g">
+<rect x="186" y="196" width="34" height="130" rx="16" fill="#86592f" transform="rotate(-38 203 211)" />
+<rect x="186" y="196" width="10" height="130" rx="5" fill="#fff" opacity="0.18" transform="rotate(-38 203 211)" />
+<circle cx="120" cy="120" r="94" fill="rgba(185,220,235,0.38)" />
+<circle cx="120" cy="120" r="94" fill="none" stroke="#5B5548" stroke-width="20" />
+<path d="M 64 96 A 62 62 0 0 1 112 52" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" opacity="0.6" />
+</g>
+        </svg>
+      </div>
+
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        gsap.set("#lupa-g", { transformOrigin: "120px 120px" });
+        tl.fromTo("#lupa-g", { rotation: -7 }, { rotation: 7, duration: 0.5, repeat: 17, yoyo: true, ease: "sine.inOut" }, 0);
+        window.__timelines["lupa"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

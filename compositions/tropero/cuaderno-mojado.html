@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        #cuaderno-mojado { position: absolute; inset: 0; font-family: Segoe UI, Arial, sans-serif; }
+        #cuaderno-mojado svg { width: 100%; height: 100%; overflow: visible; }
+      </style>
+
+      <div id="cuaderno-mojado" data-composition-id="cuaderno-mojado" data-width="640" data-height="600">
+        <svg viewBox="0 0 640 600" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="moj-soak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0710" stop-opacity="0" /><stop offset="1" stop-color="#2a0710" stop-opacity="0.65" /></linearGradient></defs>
+<ellipse id="moj-puddle" cx="320" cy="560" rx="230" ry="22" fill="#9db9d3" opacity="0.7" />
+<ellipse id="moj-rip" cx="320" cy="560" rx="60" ry="8" fill="none" stroke="#fff" stroke-width="3" opacity="0" />
+<g id="moj-book"><g transform="rotate(-3 320 290)">
+<rect x="150" y="70" width="340" height="440" rx="16" fill="#7F1B2D" />
+<rect x="150" y="70" width="38" height="440" rx="16" fill="#5e1321" />
+<rect x="162" y="80" width="300" height="9" rx="4" fill="#fff" opacity="0.12" />
+<rect x="215" y="160" width="230" height="96" rx="8" fill="#faf3e6" stroke="#d9cdb4" stroke-width="2.5" />
+<text data-layout-ignore x="330" y="224" font-size="46" font-weight="800" fill="#3a241a" text-anchor="middle">2024</text>
+<rect x="150" y="70" width="340" height="440" rx="16" fill="url(#moj-soak)" />
+<ellipse cx="260" cy="400" rx="64" ry="40" fill="#3a0a12" opacity="0.38" />
+<ellipse cx="400" cy="330" rx="46" ry="30" fill="#3a0a12" opacity="0.3" />
+<ellipse cx="320" cy="470" rx="110" ry="30" fill="#3a0a12" opacity="0.4" />
+<path d="M 170 496 q 20 18 44 4 t 44 6 t 44 -4 t 44 6 t 44 -2 t 44 6 L 490 510 L 150 510 Z" fill="#efe7d4" />
+<path d="M 170 496 q 20 18 44 4 t 44 6 t 44 -4 t 44 6 t 44 -2 t 44 6" stroke="#8a7a5c" stroke-width="3" fill="none" opacity="0.6" />
+</g></g>
+<g id="moj-d1"><path d="M 232 520 q 10 -22 0 -22 q -10 0 0 22 Z" transform="translate(0 0)" fill="#8fb2d1" /></g>
+<g id="moj-d2"><path d="M 322 522 q 10 -22 0 -22 q -10 0 0 22 Z" fill="#8fb2d1" /></g>
+<g id="moj-d3"><path d="M 414 520 q 10 -22 0 -22 q -10 0 0 22 Z" fill="#8fb2d1" /></g>
+
+        </svg>
+      </div>
+
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        gsap.set("#moj-book", { transformOrigin: "320px 520px" });
+        tl.fromTo("#moj-book", { rotation: -1.4 }, { rotation: 1.4, duration: 0.9, repeat: 13, yoyo: true, ease: "sine.inOut" }, 0);
+        [1, 2, 3].forEach((n) => {
+          tl.fromTo("#moj-d" + n, { y: 0, opacity: 0 }, { y: 44, opacity: 1, duration: 0.7, repeat: 8, repeatDelay: 0.3 + n * 0.1, ease: "power2.in" }, n * 0.45);
+        });
+        tl.fromTo("#moj-rip", { scale: 0.4, opacity: 0.7, transformOrigin: "50% 50%" }, { scale: 3, opacity: 0, duration: 1.4, repeat: 7, ease: "power1.out" }, 0.9);
+        window.__timelines["cuaderno-mojado"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

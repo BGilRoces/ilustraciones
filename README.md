@@ -21,6 +21,16 @@ Cada pieza es una sub-composición en `compositions/<marca>/` (hoy solo `tropero
 | `celular` | `compositions/tropero/celular.html` | Celular con lista de animales ("Tropas") que se va tildando | 360×600 |
 | `jeringa` | `compositions/tropero/jeringa.html` | Jeringa que se vacía gota a gota + frasco de vacuna | 660×420 |
 | `calendario` | `compositions/tropero/calendario.html` | Calendario de marzo con el día 18 resaltado y tilde de sanidad | 480×500 |
+| `cuadernos-pila` | `compositions/tropero/cuadernos-pila.html` | Pila de cuadernos con el año en el lomo; se mecen y flota polvo | 640×560 |
+| `mesa-noche` | `compositions/tropero/mesa-noche.html` | Mesa de cocina de noche: lámpara que titila, cuaderno donde se escribe, calculadora y mate | 960×760 |
+| `cuaderno-mojado` | `compositions/tropero/cuaderno-mojado.html` | Cuaderno bordó empapado: gotas que caen y ondas en el charco | 640×600 |
+| `silueta-vet` | `compositions/tropero/silueta-vet.html` | Silueta de veterinario con gorra y carpeta | 320×700 |
+| `tranquera` | `compositions/tropero/tranquera.html` | Tranquera de madera (estática) | 1080×460 |
+| `planillas-sueltas` | `compositions/tropero/planillas-sueltas.html` | Tres planillas (Pesadas, Sanidad, Compras) que se separan y aparece un "?" | 960×640 |
+| `poste-corral` | `compositions/tropero/poste-corral.html` | Poste de corral con alambres (estático) | 460×900 |
+| `estante-vacio` | `compositions/tropero/estante-vacio.html` | Estante con libros y un hueco punteado donde falta uno | 640×360 |
+| `lupa` | `compositions/tropero/lupa.html` | Lupa que se balancea (se mueve por la escena para "buscar") | 300×340 |
+| `barras-peso` | `compositions/tropero/barras-peso.html` | Tarjeta "Ganancia de peso": barras que crecen y línea ascendente | 400×290 |
 
 Cada pieza nueva también tiene su versión estática en `svg/tropero/<pieza>.svg` (sin animar, fondo transparente), y `ilustraciones.html` es la hoja de contacto para verlas todas juntas. `videos/banco-ilustraciones.html` es un video que las muestra animadas.
 
@@ -67,6 +77,7 @@ Videos guardados:
 
 - `vaca-demo`: la vaca camina, zoom a la caravana, texto "Caravana electrónica".
 - `banco-ilustraciones`: grilla con todas las piezas animadas (para ver el banco completo).
+- `el-cuaderno`: video storytelling de Tropero (~53 s, 1080×1920) con voz en off, subtítulos, música y efectos. Escenas en `index.html`/`videos/el-cuaderno.html`, subtítulos en `compositions/el-cuaderno/`, audio en `assets/el-cuaderno/`.
 
 ## En otra computadora
 
