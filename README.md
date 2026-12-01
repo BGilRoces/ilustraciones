@@ -10,6 +10,8 @@ Cada pieza es una sub-composición en `compositions/<marca>/` (hoy solo `tropero
 |---|---|---|---|
 | `campo` | `compositions/tropero/campo.html` | Cielo, sol, nubes, loma y pasto | 1080×1920 |
 | `vaca` | `compositions/tropero/vaca.html` | Vaca con caravana en la oreja y ciclo de caminata (~3,2 s) | 620×430 |
+| `vaca-caminando` | `compositions/tropero/vaca-caminando.html` | Vaca caminando (mismo ciclo que `vaca`) con cabeceo y oreja que se mueve; tiene versión SVG | 620×430 |
+| `vaca-comiendo` | `compositions/tropero/vaca-comiendo.html` | Vaca comiendo pasto: baja la cabeza, levanta con pasto en la boca y mastica; cola y oreja se mueven | 620×430 |
 | `caravana` | `compositions/tropero/caravana.html` | Caravana electrónica colgando de la oreja, se balancea y emite ondas | 520×560 |
 | `dni-vaca` | `compositions/tropero/dni-vaca.html` | "DNI bovino": tarjeta con foto, caravana, raza, peso y chip; brillo al final | 680×440 |
 | `baston-lector` | `compositions/tropero/baston-lector.html` | Bastón lector amarillo y negro con ondas; la pantalla pasa de LEYENDO a 456 789 OK | 720×440 |
